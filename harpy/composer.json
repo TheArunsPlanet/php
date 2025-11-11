@@ -1,0 +1,17 @@
+{
+    "name": "foxi/harpy",
+    "autoload": {
+        "psr-4": {
+            "Foxi\\Harpy\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "TheArunsPlanet",
+            "email": "thearunsplanet@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.11"
+    }
+}

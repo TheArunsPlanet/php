@@ -1,0 +1,17 @@
+{
+    "name": "foxi/content_moderation",
+    "autoload": {
+        "psr-4": {
+            "Foxi\\ContentModeration\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "TheArunsPlanet",
+            "email": "thearunsplanet@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.11"
+    }
+}
