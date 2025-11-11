@@ -1,0 +1,16 @@
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+
+# Logs and temporary files
+*.log
+*.cache
+
+# OS or IDE files
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+
